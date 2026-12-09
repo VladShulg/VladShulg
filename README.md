@@ -2,11 +2,11 @@
 
 **Machine Learning & Software Engineer**
 
-[![Tantir](https://img.shields.io/badge/Tantir-Team-1E40AF?style=for-the-badge&logoColor=white&labelColor=ffffff)](https://tantir.net/) [![Telegram](https://img.shields.io/badge/Telegram-111111?style=for-the-badge&logo=telegram)](https://t.me/chebukkk) [![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail)](mailto:chebukshulgin@gmail.com)
+[![Tantir](./assets/tantir-badge.svg)](https://tantir.net/) [![Telegram](https://img.shields.io/badge/Telegram-111111?style=for-the-badge&logo=telegram)](https://t.me/chebukkk) [![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail)](mailto:chebukshulgin@gmail.com)
 
 ### Selected work
 
-- **[CleverMart](https://clevermart.co.uk/)** — Co-founder & Product Engineer building web, iOS, and browser tools for UK resellers.
+- **[CleverMart](https://clevermart.co.uk/)** — Co-founder & Product Engineer.
 - **Mansi speech research** — Speech recognition and synthesis for a low-resource language. [TTS model](https://huggingface.co/Chebukkk/mansi-xttsv2) · [IWCLUL 2026 paper](https://acl-sigur.github.io/proceedings2026.pdf#page=87)
 
 ### Tech stack
